@@ -1,0 +1,29 @@
+{
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "target": "cart.validations.generate.run",
+    "input": {
+      "cart": {
+        "deliveryGroups": [
+          {
+            "deliveryAddress": null
+          }
+        ]
+      },
+      "shop": {
+        "metafield": {
+          "value": "{\"z\":[\"Delhi NCR\"],\"p\":{\"110\":\"001:0,2\"}}"
+        }
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": []
+          }
+        }
+      ]
+    }
+  }
+}

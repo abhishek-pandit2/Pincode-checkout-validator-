@@ -1,0 +1,15 @@
+query CartValidationsGenerateRunInput {
+  cart {
+    deliveryGroups {
+      deliveryAddress {
+        zip
+        countryCode
+      }
+    }
+  }
+  shop {
+    metafield(namespace: "pincode_validator", key: "serviceability") {
+      value
+    }
+  }
+}
